@@ -10,7 +10,7 @@
    "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/science_001.mp4",
    "youtube": {
     "title": "Can you get all 4? 🧪 Science Quiz #sciencequiz #trivia #shorts",
-    "description": "4 science questions, 5 seconds each. Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#trivia #quiz #shorts",
+    "description": "Science quiz: 4 questions you half-remember from school 🧪 Which one got you? Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#sciencequiz #generalknowledge #trivia #quiz #shorts",
     "tags": [
      "science quiz",
      "trivia",
@@ -21,10 +21,11 @@
     "privacyStatus": "public"
    },
    "tiktok": {
-    "caption": "4 science questions most people half-remember from school 🧪 Comment your score out of 4 👇 #sciencequiz #trivia #quiztime #science #fyp",
+    "caption": "Science quiz: 4 questions you half-remember from school 🧪 Which one got you? Comment your score out of 4 👇 #sciencequiz #generalknowledge #trivia #quiz",
     "is_aigc": true
    },
-   "status": "pending"
+   "status": "pending",
+   "pinned_comment": "Which question got you: 1, 2, 3 or 4? 🧪"
   },
   {
    "date": "2026-12-24",
@@ -32,7 +33,7 @@
    "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/movies_001.mp4",
    "youtube": {
     "title": "Miss one and you lose 🎬 Movie Quiz #moviequiz #trivia #shorts",
-    "description": "4 movie questions, 5 seconds each. Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#trivia #quiz #shorts",
+    "description": "Movie trivia quiz: miss one and you lose 🎬 How many did you get out of 4? 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#movietrivia #moviequiz #trivia #quiz #shorts",
     "tags": [
      "movie quiz",
      "movie trivia",
@@ -43,10 +44,11 @@
     "privacyStatus": "public"
    },
    "tiktok": {
-    "caption": "Miss one and you lose 🎬 Comment your score out of 4 👇 #moviequiz #movietrivia #trivia #quiztime #fyp",
+    "caption": "Movie trivia quiz: miss one and you lose 🎬 How many did you get out of 4? 👇 #movietrivia #moviequiz #trivia #quiz",
     "is_aigc": true
    },
-   "status": "pending"
+   "status": "pending",
+   "pinned_comment": "Which film did you get wrong? 🎬"
   },
   {
    "date": "2026-12-25",
@@ -54,7 +56,7 @@
    "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/christmas_hard_001.mp4",
    "youtube": {
     "title": "Christmas HARD MODE 🎄 Can you get all 4? #christmasquiz #trivia #shorts",
-    "description": "4 hard Christmas questions, 5 seconds each. Comment your score out of 4 👇 Merry Christmas!\nNew quiz every day. Follow @triviaquizzyquests\n\n#trivia #quiz #shorts",
+    "description": "Christmas quiz, HARD MODE 🎄 Only 5 seconds each. Comment your score out of 4 👇 Merry Christmas!\nNew quiz every day. Follow @triviaquizzyquests\n\n#christmasquiz #christmastrivia #trivia #quiz #shorts",
     "tags": [
      "christmas quiz",
      "christmas trivia",
@@ -65,10 +67,11 @@
     "privacyStatus": "public"
    },
    "tiktok": {
-    "caption": "Christmas hard mode 🎄 Only 5 seconds each. Comment your score out of 4 👇 Merry Christmas! #christmasquiz #christmas #trivia #quiztime #fyp",
+    "caption": "Christmas quiz, HARD MODE 🎄 Only 5 seconds each. Comment your score out of 4 👇 Merry Christmas! #christmasquiz #christmastrivia #trivia #quiz",
     "is_aigc": true
    },
-   "status": "pending"
+   "status": "pending",
+   "pinned_comment": "Did anyone get the Christmas card one? 🎄"
   },
   {
    "date": "2026-12-26",
@@ -76,7 +79,7 @@
    "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/truefalse_001.mp4",
    "youtube": {
     "title": "True or False? 🤔 5 questions, 5 seconds each #trueorfalse #trivia #shorts",
-    "description": "5 true or false questions, 5 seconds each. Comment your score out of 5 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#trivia #quiz #shorts",
+    "description": "True or false quiz: 5 things you were told growing up 🤔 Comment your score out of 5 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#trueorfalse #funfacts #trivia #quiz #shorts",
     "tags": [
      "true or false",
      "trivia",
@@ -87,10 +90,11 @@
     "privacyStatus": "public"
    },
    "tiktok": {
-    "caption": "True or false? 🤔 Miss one and you lose. Comment your score out of 5 👇 #trueorfalse #trivia #funfacts #quiztime #fyp",
+    "caption": "True or false quiz: 5 things you were told growing up 🤔 Comment your score out of 5 👇 #trueorfalse #funfacts #trivia #quiz",
     "is_aigc": true
    },
-   "status": "pending"
+   "status": "pending",
+   "pinned_comment": "Which one surprised you most? 🤔"
   },
   {
    "date": "2026-12-27",
@@ -98,7 +102,7 @@
    "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/bestof_001.mp4",
    "youtube": {
     "title": "Best of the week 🏆 Can you get all 4? #trivia #quiz #shorts",
-    "description": "The best questions of the week. Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#trivia #quiz #shorts",
+    "description": "General knowledge quiz: the best questions of the week 🏆 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#generalknowledge #trivia #quiz #pubquiz #shorts",
     "tags": [
      "general knowledge",
      "trivia",
@@ -109,10 +113,11 @@
     "privacyStatus": "public"
    },
    "tiktok": {
-    "caption": "Best of the week 🏆 Comment your score out of 4 👇 #trivia #generalknowledge #quiztime #quiz #fyp",
+    "caption": "General knowledge quiz: the best questions of the week 🏆 Comment your score out of 4 👇 #generalknowledge #trivia #quiz #pubquiz",
     "is_aigc": true
    },
-   "status": "pending"
+   "status": "pending",
+   "pinned_comment": "Be honest, how many did you get? 🏆"
   },
   {
    "date": "2026-12-28",
@@ -120,7 +125,7 @@
    "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/history_001.mp4",
    "youtube": {
     "title": "Can you get all 4? 🏛️ History Quiz #historyquiz #trivia #shorts",
-    "description": "4 history questions, 5 seconds each. Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#trivia #quiz #shorts",
+    "description": "History quiz: miss one and you lose 🏛️ Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#historyquiz #history #trivia #quiz #shorts",
     "tags": [
      "history quiz",
      "trivia",
@@ -131,10 +136,11 @@
     "privacyStatus": "public"
    },
    "tiktok": {
-    "caption": "Miss one and you lose 😬 Comment your score out of 4 👇 #historyquiz #trivia #quiztime #history #fyp",
+    "caption": "History quiz: miss one and you lose 🏛️ Comment your score out of 4 👇 #historyquiz #history #trivia #quiz",
     "is_aigc": true
    },
-   "status": "pending"
+   "status": "pending",
+   "pinned_comment": "Which one got you: 1, 2, 3 or 4? 🏛️"
   },
   {
    "date": "2026-12-29",
@@ -142,7 +148,7 @@
    "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/geography_001.mp4",
    "youtube": {
     "title": "Only 5 seconds each 🌍 Geography Quiz #geographyquiz #trivia #shorts",
-    "description": "4 geography questions, 5 seconds each. Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#trivia #quiz #shorts",
+    "description": "Geography quiz: only 5 seconds each 🌍 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#geographyquiz #geography #trivia #quiz #shorts",
     "tags": [
      "geography quiz",
      "trivia",
@@ -153,10 +159,11 @@
     "privacyStatus": "public"
    },
    "tiktok": {
-    "caption": "Only 5 seconds each 🌍 Comment your score out of 4 👇 #geography #geographyquiz #trivia #quiztime #fyp",
+    "caption": "Geography quiz: only 5 seconds each 🌍 Comment your score out of 4 👇 #geographyquiz #geography #trivia #quiz",
     "is_aigc": true
    },
-   "status": "pending"
+   "status": "pending",
+   "pinned_comment": "Did the last one catch you out? 🌍"
   }
  ]
 }
