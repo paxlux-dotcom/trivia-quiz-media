@@ -25,7 +25,8 @@
     "is_aigc": true
    },
    "status": "pending",
-   "pinned_comment": "Which question got you: 1, 2, 3 or 4? 🧪"
+   "pinned_comment": "Which question got you: 1, 2, 3 or 4? 🧪",
+   "slot": "A"
   },
   {
    "date": "2026-12-24",
@@ -48,7 +49,8 @@
     "is_aigc": true
    },
    "status": "pending",
-   "pinned_comment": "Which film did you get wrong? 🎬"
+   "pinned_comment": "Which film did you get wrong? 🎬",
+   "slot": "A"
   },
   {
    "date": "2026-12-25",
@@ -71,7 +73,8 @@
     "is_aigc": true
    },
    "status": "pending",
-   "pinned_comment": "Did anyone get the Christmas card one? 🎄"
+   "pinned_comment": "Did anyone get the Christmas card one? 🎄",
+   "slot": "A"
   },
   {
    "date": "2026-12-26",
@@ -94,7 +97,8 @@
     "is_aigc": true
    },
    "status": "pending",
-   "pinned_comment": "Which one surprised you most? 🤔"
+   "pinned_comment": "Which one surprised you most? 🤔",
+   "slot": "A"
   },
   {
    "date": "2026-12-27",
@@ -117,7 +121,8 @@
     "is_aigc": true
    },
    "status": "pending",
-   "pinned_comment": "Be honest, how many did you get? 🏆"
+   "pinned_comment": "Be honest, how many did you get? 🏆",
+   "slot": "A"
   },
   {
    "date": "2026-12-28",
@@ -140,7 +145,8 @@
     "is_aigc": true
    },
    "status": "pending",
-   "pinned_comment": "Which one got you: 1, 2, 3 or 4? 🏛️"
+   "pinned_comment": "Which one got you: 1, 2, 3 or 4? 🏛️",
+   "slot": "A"
   },
   {
    "date": "2026-12-29",
@@ -163,7 +169,345 @@
     "is_aigc": true
    },
    "status": "pending",
-   "pinned_comment": "Did the last one catch you out? 🌍"
+   "pinned_comment": "Did the last one catch you out? 🌍",
+   "slot": "A"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "A",
+   "episode": "science_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/science_002.mp4",
+   "youtube": {
+    "title": "Can you get all 4? 🧪 Science Quiz #sciencequiz #trivia #shorts",
+    "description": "Science quiz: 4 questions from school 🧪 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#sciencequiz #generalknowledge #trivia #quiz #shorts",
+    "tags": [
+     "science quiz",
+     "trivia",
+     "quiz",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Science quiz: 4 questions from school 🧪 How many did you get? Comment your score out of 4 👇 #sciencequiz #generalknowledge #trivia #quiz",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which one caught you out? 🧪",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "B",
+   "episode": "flags_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/flags_001.mp4",
+   "youtube": {
+    "title": "Guess the flag 🚩 Can you get all 4? #flagquiz #geography #shorts",
+    "description": "Guess the flag: 4 countries, 5 seconds each 🚩 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#flagquiz #guesstheflag #geography #trivia #shorts",
+    "tags": [
+     "flag quiz",
+     "guess the flag",
+     "geography quiz",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Guess the flag quiz: 4 countries, 5 seconds each 🚩 Comment your score out of 4 👇 #flagquiz #guesstheflag #geography #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Did the last one get you? 🇳🇵",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "A",
+   "episode": "movies_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/movies_002.mp4",
+   "youtube": {
+    "title": "Miss one and you lose 🎬 Movie Quiz #moviequiz #trivia #shorts",
+    "description": "Movie quiz: 4 questions, 5 seconds each 🎬 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#moviequiz #movietrivia #trivia #quiz #shorts",
+    "tags": [
+     "movie quiz",
+     "film trivia",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Movie trivia quiz: 4 questions, 5 seconds each 🎬 Comment your score out of 4 👇 #movietrivia #moviequiz #trivia #quiz",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which film question got you? 🎬",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "B",
+   "episode": "emoji_movies_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/emoji_movies_001.mp4",
+   "youtube": {
+    "title": "Guess the movie from emojis 🍿 #emojiquiz #moviequiz #shorts",
+    "description": "Guess the movie from the emojis 🍿 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#emojiquiz #guessthemovie #moviequiz #trivia #shorts",
+    "tags": [
+     "emoji quiz",
+     "guess the movie",
+     "movie quiz",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Guess the movie from the emojis 🍿 How many did you get out of 4? 👇 #emojiquiz #guessthemovie #moviequiz #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Make an emoji puzzle for the next quiz 👇🍿",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "A",
+   "episode": "newyear_hard_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/newyear_hard_001.mp4",
+   "youtube": {
+    "title": "New Year HARD MODE 🎆 Can you get all 4? #newyearquiz #trivia #shorts",
+    "description": "New Year hard mode: 4 tough questions 🎆 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#newyearquiz #hardquiz #trivia #quiz #shorts",
+    "tags": [
+     "new year quiz",
+     "hard quiz",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "New Year hard mode quiz: 4 tough questions 🎆 Comment your score out of 4 👇 Happy New Year! #newyearquiz #hardquiz #trivia #quiz",
+    "is_aigc": true
+   },
+   "pinned_comment": "Happy New Year! 🎆 What did you score?",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "B",
+   "episode": "which_first_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/which_first_001.mp4",
+   "youtube": {
+    "title": "Which came first? 🤯 History Quiz #history #trivia #shorts",
+    "description": "Which came first? 5 pairs that mess with your sense of history 🤯 Comment your score out of 5 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#whichcamefirst #historyquiz #funfacts #trivia #shorts",
+    "tags": [
+     "which came first",
+     "history quiz",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Which came first? 5 pairs that mess with your sense of history 🤯 Comment your score out of 5 👇 #whichcamefirst #historyquiz #funfacts #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which one shocked you most? 🤯",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "A",
+   "episode": "truefalse_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/truefalse_002.mp4",
+   "youtube": {
+    "title": "True or False? 🤔 5 things you were told #trueorfalse #trivia #shorts",
+    "description": "True or false: 5 things you were told growing up 🤔 Comment your score out of 5 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#trueorfalse #funfacts #trivia #quiz #shorts",
+    "tags": [
+     "true or false",
+     "fun facts",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "True or false quiz: 5 things you were told growing up 🤔 Comment your score out of 5 👇 #trueorfalse #funfacts #trivia #quiz",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which one surprised you most? 🤔",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "B",
+   "episode": "which_bigger_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/which_bigger_001.mp4",
+   "youtube": {
+    "title": "Which is bigger? 📏 Easy... or is it? #trivia #quiz #shorts",
+    "description": "Which is bigger? 5 questions that sound easy, but aren't 📏 Comment your score out of 5 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#whichisbigger #funfacts #generalknowledge #trivia #shorts",
+    "tags": [
+     "which is bigger",
+     "general knowledge",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Which is bigger? 5 questions that sound easy, but aren't 📏 Comment your score out of 5 👇 #whichisbigger #funfacts #generalknowledge #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Did Texas vs France get you? 📏",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-03",
+   "slot": "A",
+   "episode": "bestof_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/bestof_002.mp4",
+   "youtube": {
+    "title": "General knowledge quiz 🏆 Can you get all 4? #trivia #quiz #shorts",
+    "description": "General knowledge: 4 questions, 5 seconds each 🏆 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#generalknowledge #pubquiz #trivia #quiz #shorts",
+    "tags": [
+     "general knowledge",
+     "pub quiz",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "General knowledge quiz: 4 questions, 5 seconds each 🏆 Comment your score out of 4 👇 #generalknowledge #pubquiz #trivia #quiz",
+    "is_aigc": true
+   },
+   "pinned_comment": "Be honest, how many did you get? 🏆",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-03",
+   "slot": "B",
+   "episode": "saying_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/saying_001.mp4",
+   "youtube": {
+    "title": "Finish the saying 🗣️ Can you get all 4? #trivia #quiz #shorts",
+    "description": "Finish the saying: 4 sayings, 5 seconds each 🗣️ Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#finishthesaying #sayings #trivia #quiz #shorts",
+    "tags": [
+     "finish the saying",
+     "sayings quiz",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Finish the saying quiz: 4 sayings, 5 seconds each 🗣️ Comment your score out of 4 👇 #finishthesaying #sayings #trivia #quiz",
+    "is_aigc": true
+   },
+   "pinned_comment": "What saying should we do next? 👇",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-04",
+   "slot": "A",
+   "episode": "history_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/history_002.mp4",
+   "youtube": {
+    "title": "Can you get all 4? 🏛️ History Quiz #historyquiz #trivia #shorts",
+    "description": "History quiz: 4 questions, 5 seconds each 🏛️ Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#historyquiz #history #trivia #quiz #shorts",
+    "tags": [
+     "history quiz",
+     "trivia",
+     "quiz",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "History quiz: 4 questions, 5 seconds each 🏛️ Comment your score out of 4 👇 #historyquiz #history #trivia #quiz",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which year did you guess wrong? 🏛️",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-04",
+   "slot": "B",
+   "episode": "flags_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/flags_002.mp4",
+   "youtube": {
+    "title": "Guess the flag 🚩 4 countries, 5 seconds #flagquiz #geography #shorts",
+    "description": "Guess the flag: 4 countries, 5 seconds each 🚩 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#flagquiz #guesstheflag #geography #trivia #shorts",
+    "tags": [
+     "flag quiz",
+     "guess the flag",
+     "geography quiz",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Guess the flag quiz: 4 countries, 5 seconds each 🚩 Comment your score out of 4 👇 #flagquiz #guesstheflag #geography #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which flag should be next? 🚩",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-05",
+   "slot": "A",
+   "episode": "geography_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/geography_002.mp4",
+   "youtube": {
+    "title": "Miss one and you lose 🌍 Geography Quiz #geographyquiz #trivia #shorts",
+    "description": "Geography quiz: 4 questions, 5 seconds each 🌍 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#geographyquiz #geography #trivia #quiz #shorts",
+    "tags": [
+     "geography quiz",
+     "trivia",
+     "quiz",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Geography quiz: 4 questions, 5 seconds each 🌍 Comment your score out of 4 👇 #geographyquiz #geography #trivia #quiz",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which one got you? 🌍",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-05",
+   "slot": "B",
+   "episode": "emoji_movies_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/emoji_movies_002.mp4",
+   "youtube": {
+    "title": "Guess the movie from 3 emojis 🍿 #emojiquiz #moviequiz #shorts",
+    "description": "Guess the movie from the emojis 🍿 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#emojiquiz #guessthemovie #moviequiz #trivia #shorts",
+    "tags": [
+     "emoji quiz",
+     "guess the movie",
+     "movie quiz",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Guess the movie from the emojis 🍿 Comment your score out of 4 👇 #emojiquiz #guessthemovie #moviequiz #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which one took you longest? 🍿",
+   "status": "pending"
   }
- ]
+ ],
+ "note": "Several entries can share a date (slot A, B, C). An entry with youtube null is TikTok only."
 }
