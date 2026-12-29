@@ -221,6 +221,30 @@
    "status": "pending"
   },
   {
+   "date": "2026-12-30",
+   "slot": "D",
+   "episode": "facts_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_001.mp4",
+   "youtube": {
+    "title": "5 facts that sound fake but are true 🤯 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 facts that sound fake but are true 🤯 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "did you know",
+     "fun facts",
+     "facts that sound fake",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Did you know? Sound fake but true facts 🤯 5 facts that sound fake but are true. Which one shocked you? Comment the number 👇 #didyouknow #facts #funfacts #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Number 5 genuinely broke my brain 🤯 Which one got you?",
+   "status": "pending"
+  },
+  {
    "date": "2026-12-31",
    "slot": "A",
    "episode": "movies_002",
@@ -266,6 +290,30 @@
     "is_aigc": true
    },
    "pinned_comment": "Make an emoji puzzle for the next quiz 👇🍿",
+   "status": "pending"
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "D",
+   "episode": "facts_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_002.mp4",
+   "youtube": {
+    "title": "5 space facts that sound made up 🪐 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 space facts that sound made up 🪐 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "space facts",
+     "did you know",
+     "solar system facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Did you know? Space facts 🤯 5 space facts that sound made up 🪐. Which one shocked you? Comment the number 👇 #spacefacts #didyouknow #space #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Saturn floating in a bath is my favourite 🪐 Which one got you?",
    "status": "pending"
   },
   {
@@ -317,6 +365,30 @@
    "status": "pending"
   },
   {
+   "date": "2027-01-01",
+   "slot": "D",
+   "episode": "facts_003",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_003.mp4",
+   "youtube": {
+    "title": "5 animal facts that sound fake 🦦 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 animal facts that sound fake 🦦 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "animal facts",
+     "did you know",
+     "fun facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Did you know? Animal facts 🤯 5 animal facts that sound fake 🦦. Which one shocked you? Comment the number 👇 #animalfacts #didyouknow #animals #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Sea otters, enough said 🦦 Which one got you?",
+   "status": "pending"
+  },
+  {
    "date": "2027-01-02",
    "slot": "A",
    "episode": "truefalse_002",
@@ -362,6 +434,30 @@
     "is_aigc": true
    },
    "pinned_comment": "Did Texas vs France get you? 📏",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "D",
+   "episode": "facts_004",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_004.mp4",
+   "youtube": {
+    "title": "5 history facts that sound fake but are true 🏺 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 history facts that sound fake but are true 🏺 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "history facts",
+     "did you know",
+     "facts that sound fake",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Did you know? History facts 🤯 5 history facts that sound fake but are true 🏺. Which one shocked you? Comment the number 👇 #historyfacts #didyouknow #history #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Cleopatra and the Moon landing… which one got you? 🏺",
    "status": "pending"
   },
   {
@@ -413,6 +509,30 @@
    "status": "pending"
   },
   {
+   "date": "2027-01-03",
+   "slot": "D",
+   "episode": "facts_005",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_005.mp4",
+   "youtube": {
+    "title": "5 facts about your body that sound fake 🦴 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 facts about your body that sound fake 🦴 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "human body facts",
+     "did you know",
+     "science facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Did you know? Body facts 🤯 5 facts about your body that sound fake 🦴. Which one shocked you? Comment the number 👇 #humanbody #didyouknow #sciencefacts #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "You have fewer bones than a baby 👶 Which one got you?",
+   "status": "pending"
+  },
+  {
    "date": "2027-01-04",
    "slot": "A",
    "episode": "history_002",
@@ -461,6 +581,30 @@
    "status": "pending"
   },
   {
+   "date": "2027-01-04",
+   "slot": "D",
+   "episode": "facts_006",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_006.mp4",
+   "youtube": {
+    "title": "5 geography facts that sound fake 🌍 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 geography facts that sound fake 🌍 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "geography facts",
+     "did you know",
+     "map facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Did you know? Geography facts 🤯 5 geography facts that sound fake 🌍. Which one shocked you? Comment the number 👇 #geography #didyouknow #maps #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Australia vs the Moon 🌕 Which one got you?",
+   "status": "pending"
+  },
+  {
    "date": "2027-01-05",
    "slot": "A",
    "episode": "geography_002",
@@ -506,6 +650,30 @@
     "is_aigc": true
    },
    "pinned_comment": "Which one took you longest? 🍿",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-05",
+   "slot": "D",
+   "episode": "facts_007",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_007.mp4",
+   "youtube": {
+    "title": "5 food facts that sound fake 🍌 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 food facts that sound fake 🍌 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "food facts",
+     "did you know",
+     "fun facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Did you know? Food facts 🤯 5 food facts that sound fake 🍌. Which one shocked you? Comment the number 👇 #foodfacts #didyouknow #funfacts #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Bananas are berries and I'm still not okay 🍌 Which one got you?",
    "status": "pending"
   }
  ],
