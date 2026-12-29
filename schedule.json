@@ -439,25 +439,25 @@
   {
    "date": "2027-01-04",
    "slot": "B",
-   "episode": "flags_002",
-   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/flags_002.mp4",
+   "episode": "ladder_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/ladder_001.mp4",
    "youtube": {
-    "title": "Guess the flag 🚩 4 countries, 5 seconds #flagquiz #geography #shorts",
-    "description": "Guess the flag: 4 countries, 5 seconds each 🚩 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#flagquiz #guesstheflag #geography #trivia #shorts",
+    "title": "Easy to impossible 🔥 How far can you get? #trivia #quiz #shorts",
+    "description": "Easy to impossible: 6 questions, each one harder 🔥 Which level did you reach? Comment it 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#trivia #generalknowledge #quiz #pubquiz #shorts",
     "tags": [
-     "flag quiz",
-     "guess the flag",
-     "geography quiz",
+     "easy to impossible",
+     "trivia",
+     "general knowledge quiz",
      "shorts"
     ],
     "categoryId": "27",
     "privacyStatus": "public"
    },
    "tiktok": {
-    "caption": "Guess the flag quiz: 4 countries, 5 seconds each 🚩 Comment your score out of 4 👇 #flagquiz #guesstheflag #geography #trivia",
+    "caption": "Easy to impossible quiz 🔥 6 questions, each one harder. Which level did you reach? Comment it 👇 #trivia #generalknowledge #quiz #pubquiz",
     "is_aigc": true
    },
-   "pinned_comment": "Which flag should be next? 🚩",
+   "pinned_comment": "Be honest, which level did you reach? 🔥",
    "status": "pending"
   },
   {
