@@ -675,6 +675,510 @@
    },
    "pinned_comment": "Bananas are berries and I'm still not okay 🍌 Which one got you?",
    "status": "pending"
+  },
+  {
+   "date": "2027-01-06",
+   "slot": "A",
+   "episode": "science_003",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/science_003.mp4",
+   "youtube": {
+    "title": "Science quiz: can you get all 4? 🧪 #sciencequiz #trivia #shorts",
+    "description": "Science quiz: 4 questions, 5 seconds each 🧪 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#sciencequiz #quiz #trivia #shorts",
+    "tags": [
+     "science quiz",
+     "quiz",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Science quiz: 4 questions, 5 seconds each 🧪 Number 1 catches everyone out. Comment your score out of 4 👇 #sciencequiz #quiz #trivia #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Be honest, did number 1 get you? ☀️",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-06",
+   "slot": "B",
+   "episode": "ladder_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/ladder_002.mp4",
+   "youtube": {
+    "title": "Easy to IMPOSSIBLE quiz 🔥 How far can you get? #quiz #trivia #shorts",
+    "description": "Easy to impossible: 6 questions, each one harder 🔥 Which level did you reach? 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#easytoimpossible #generalknowledgequiz #trivia #shorts",
+    "tags": [
+     "easy to impossible",
+     "general knowledge quiz",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Easy to impossible quiz: 6 questions, each one harder 🔥 Which level did you reach? 👇 #generalknowledge #quiz #trivia #quiztime",
+    "is_aigc": true
+   },
+   "pinned_comment": "Comment your level 👇 Nobody gets Impossible 😅",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-06",
+   "slot": "D",
+   "episode": "facts_008",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_008.mp4",
+   "youtube": {
+    "title": "5 body facts that sound fake 🧠 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 body facts that sound fake 🧠 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "body facts",
+     "did you know",
+     "fun facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "5 body facts that sound fake 🧠 Which one shocked you most? Comment the number 👇 #bodyfacts #didyouknow #science #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "The 10% brain thing was a lie all along 🧠 Which one got you?",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-07",
+   "slot": "A",
+   "episode": "movies_003",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/movies_003.mp4",
+   "youtube": {
+    "title": "Awards season movie quiz 🏆 Can you get all 4? #moviequiz #trivia #shorts",
+    "description": "Awards season movie quiz: 4 questions, 5 seconds each 🏆 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#moviequiz #filmtrivia #trivia #shorts",
+    "tags": [
+     "movie quiz",
+     "film trivia",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Movie quiz for awards season 🏆 4 questions, 5 seconds each. Comment your score out of 4 👇 #moviequiz #filmtok #goldenglobes #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which one did you get wrong? 🎬",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-07",
+   "slot": "B",
+   "episode": "flags_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/flags_002.mp4",
+   "youtube": {
+    "title": "Guess the flag: 4 countries 🚩 #flagquiz #geography #shorts",
+    "description": "Guess the flag: 4 countries, 5 seconds each 🚩 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#flagquiz #guesstheflag #trivia #shorts",
+    "tags": [
+     "flag quiz",
+     "guess the flag",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Guess the flag quiz: 4 countries, 5 seconds each 🚩 Comment your score out of 4 👇 #flagquiz #guesstheflag #geography #quiz",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which flag got you? 🚩",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-07",
+   "slot": "D",
+   "episode": "facts_009",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_009.mp4",
+   "youtube": {
+    "title": "5 space facts that sound made up 🌗 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 space facts that sound made up 🌗 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "space facts",
+     "did you know",
+     "fun facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "5 space facts that sound made up 🌗 Which one shocked you most? Comment the number 👇 #spacefacts #didyouknow #space #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "There's no dark side of the Moon 🌗 Did you know?",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-08",
+   "slot": "A",
+   "episode": "hard_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/hard_002.mp4",
+   "youtube": {
+    "title": "HARD MODE quiz 🔥 Most people can't get all 4 #hardquiz #trivia #shorts",
+    "description": "Hard mode: 4 tough questions 🔥 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#hardquiz #generalknowledge #trivia #shorts",
+    "tags": [
+     "hard quiz",
+     "general knowledge",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Hard mode quiz: 4 tough questions, 5 seconds each 🔥 Comment your score out of 4 👇 #hardquiz #generalknowledge #quiz #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "4/4 or be honest? 😅",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-08",
+   "slot": "B",
+   "episode": "gcse_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/gcse_001.mp4",
+   "youtube": {
+    "title": "Could you pass your GCSEs? 📚 4 exam-style questions #gcse #quiz #shorts",
+    "description": "Mock season: could you still pass your GCSEs? 4 exam-style questions 📚 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#gcsequiz #gcserevision #trivia #shorts",
+    "tags": [
+     "gcse quiz",
+     "gcse revision",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Could you still pass your GCSEs? 📚 4 exam-style questions for mock season. Comment your score out of 4 👇 #gcse #gcserevision #revision #studytok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Tag someone doing their mocks 📚",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-08",
+   "slot": "D",
+   "episode": "facts_010",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_010.mp4",
+   "youtube": {
+    "title": "5 music facts that sound fake 🎹 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 music facts that sound fake 🎹 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "music facts",
+     "did you know",
+     "fun facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "5 music facts that sound fake 🎹 Which one shocked you most? Comment the number 👇 #musicfacts #didyouknow #davidbowie #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Mozart didn't write Twinkle Twinkle?! 🎹 Which one got you?",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-09",
+   "slot": "A",
+   "episode": "truefalse_003",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/truefalse_003.mp4",
+   "youtube": {
+    "title": "True or false? 5 things you've probably heard 🤔 #truefalse #trivia #shorts",
+    "description": "True or false: 5 things you've probably heard 🤔 Comment your score out of 5 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#trueorfalsequiz #myths #trivia #shorts",
+    "tags": [
+     "true or false quiz",
+     "myths",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "True or false? 5 things you've probably heard. Some are wrong 🤔 Comment your score out of 5 👇 #trueorfalse #mythbusting #quiz #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which one did you believe? 🐂",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-09",
+   "slot": "B",
+   "episode": "brands_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/brands_001.mp4",
+   "youtube": {
+    "title": "What do brand names mean? 🏷️ IKEA, LEGO, Nike #brands #quiz #shorts",
+    "description": "What do brand names really mean? 4 questions 🏷️ Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#brandnames #brandquiz #trivia #shorts",
+    "tags": [
+     "brand names",
+     "brand quiz",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "What do brand names really mean? IKEA, LEGO, Nike, Google 🏷️ Comment your score out of 4 👇 #brandquiz #funfacts #quiz #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Did you know what IKEA stands for? 🤯",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-09",
+   "slot": "D",
+   "episode": "facts_011",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_011.mp4",
+   "youtube": {
+    "title": "5 tech facts that sound fake 📱 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 tech facts that sound fake 📱 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "tech facts",
+     "did you know",
+     "fun facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "5 tech facts that sound fake 📱 Which one shocked you most? Comment the number 👇 #techfacts #didyouknow #iphone #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "The iPhone is 20 years old 📱 Which one shocked you?",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-10",
+   "slot": "A",
+   "episode": "bestof_003",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/bestof_003.mp4",
+   "youtube": {
+    "title": "General knowledge quiz: number 1 fools everyone 🏆 #quiz #trivia #shorts",
+    "description": "General knowledge: 4 questions, 5 seconds each 🏆 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#generalknowledgequiz #quiz #trivia #shorts",
+    "tags": [
+     "general knowledge quiz",
+     "quiz",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "General knowledge quiz: number 1 fools almost everyone 🏆 Comment your score out of 4 👇 #generalknowledge #quiz #trivia #quiztime",
+    "is_aigc": true
+   },
+   "pinned_comment": "Did you say the Sahara too? 🏜️",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-10",
+   "slot": "B",
+   "episode": "atoz_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/atoz_001.mp4",
+   "youtube": {
+    "title": "A to E quiz 🔤 Every answer starts with the next letter #quiz #trivia #shorts",
+    "description": "A to E quiz: every answer starts with the next letter 🔤 Comment your score out of 5 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#atozquiz #alphabetquiz #trivia #shorts",
+    "tags": [
+     "a to z quiz",
+     "alphabet quiz",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "A to E quiz: every answer starts with the next letter 🔤 Comment your score out of 5 👇 #alphabetquiz #generalknowledge #quiz #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Should we do F to J next? 🔤",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-10",
+   "slot": "D",
+   "episode": "facts_012",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_012.mp4",
+   "youtube": {
+    "title": "5 UK facts that sound fake 🇬🇧 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 UK facts that sound fake 🇬🇧 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "UK facts",
+     "did you know",
+     "fun facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "5 UK facts that sound fake 🇬🇧 Which one shocked you most? Comment the number 👇 #ukfacts #didyouknow #london #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Big Ben isn't the tower 🕰️ Which one got you?",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-11",
+   "slot": "A",
+   "episode": "history_003",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/history_003.mp4",
+   "youtube": {
+    "title": "History quiz: can you get all 4? 📜 #historyquiz #trivia #shorts",
+    "description": "History quiz: 4 questions, 5 seconds each 📜 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#historyquiz #britishhistory #trivia #shorts",
+    "tags": [
+     "history quiz",
+     "british history",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "History quiz: 4 questions, 5 seconds each 📜 Comment your score out of 4 👇 #historyquiz #britishhistory #quiz #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Which one got you? 👑",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-11",
+   "slot": "B",
+   "episode": "older_001",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/older_001.mp4",
+   "youtube": {
+    "title": "Older than you think 🤯 Which came first? #history #quiz #shorts",
+    "description": "Older than you think: 5 'which came first' pairs 🤯 Comment your score out of 5 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#whichcamefirst #historyfacts #trivia #shorts",
+    "tags": [
+     "which came first",
+     "history facts",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Older than you think: 5 'which came first' pairs 🤯 Comment your score out of 5 👇 #whichcamefirst #historyfacts #funfacts #quiz",
+    "is_aigc": true
+   },
+   "pinned_comment": "The lighter is older than the match?! 🔥",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-11",
+   "slot": "D",
+   "episode": "facts_013",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_013.mp4",
+   "youtube": {
+    "title": "5 everyday facts that sound fake 🦇 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 everyday facts that sound fake 🦇 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "everyday facts",
+     "did you know",
+     "fun facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "5 everyday facts that sound fake 🦇 Which one shocked you most? Comment the number 👇 #funfacts #didyouknow #mythbusting #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "Bats aren't blind 🦇 Which one shocked you?",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-12",
+   "slot": "A",
+   "episode": "geography_003",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/geography_003.mp4",
+   "youtube": {
+    "title": "Geography quiz: only 5 seconds each 🌍 #geography #quiz #shorts",
+    "description": "Geography quiz: 4 questions, 5 seconds each 🌍 Comment your score out of 4 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#geographyquiz #capitalcities #trivia #shorts",
+    "tags": [
+     "geography quiz",
+     "capital cities",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Geography quiz: only 5 seconds each 🌍 Comment your score out of 4 👇 #geographyquiz #capitalcities #quiz #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "Did you say Istanbul? 🇹🇷",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-12",
+   "slot": "B",
+   "episode": "which_bigger_002",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/which_bigger_002.mp4",
+   "youtube": {
+    "title": "Which is bigger? 5 that sound easy, but aren't 🌍 #quiz #trivia #shorts",
+    "description": "Which is bigger? 5 questions that sound easy, but aren't 🌍 Comment your score out of 5 👇\nNew quiz every day. Follow @triviaquizzyquests\n\n#whichisbigger #geography #trivia #shorts",
+    "tags": [
+     "which is bigger",
+     "geography",
+     "trivia",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "Which is bigger? 5 questions that sound easy, but aren't 🌍 Comment your score out of 5 👇 #whichisbigger #geography #quiz #trivia",
+    "is_aigc": true
+   },
+   "pinned_comment": "New Zealand is bigger than the UK?! 🇳🇿",
+   "status": "pending"
+  },
+  {
+   "date": "2027-01-12",
+   "slot": "D",
+   "episode": "facts_014",
+   "video_url": "https://raw.githubusercontent.com/paxlux-dotcom/trivia-quiz-media/main/videos/facts_014.mp4",
+   "youtube": {
+    "title": "5 ocean facts that sound fake 🌊 #didyouknow #facts #shorts",
+    "description": "Did you know? 5 ocean facts that sound fake 🌊 Which one shocked you most? Comment the number 👇\nA new fact video every day. Follow @triviaquizzyquests\n\n#didyouknow #facts #funfacts #shorts",
+    "tags": [
+     "ocean facts",
+     "did you know",
+     "fun facts",
+     "shorts"
+    ],
+    "categoryId": "27",
+    "privacyStatus": "public"
+   },
+   "tiktok": {
+    "caption": "5 ocean facts that sound fake 🌊 Which one shocked you most? Comment the number 👇 #oceanfacts #didyouknow #ocean #learnontiktok",
+    "is_aigc": true
+   },
+   "pinned_comment": "The sea isn't blue because of the sky 🌊 Which one got you?",
+   "status": "pending"
   }
  ],
  "note": "Several entries can share a date (slot A, B, C). An entry with youtube null is TikTok only."
